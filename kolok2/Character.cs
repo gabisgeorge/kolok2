@@ -40,5 +40,6 @@ namespace kolok2
         {
             return $"Имя: {Name}, Класс: {Class}, HP: {HP}, Атака: {Attack}";
         }
+
     }
 }
